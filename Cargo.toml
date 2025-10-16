@@ -1,0 +1,29 @@
+[package]
+name = "egui-d3d11-renderer"
+version = "0.1.0"
+edition = "2021"
+authors = ["cohaereo <cohae@cohae.dev>"]
+description = "D3D11 renderer backend for egui"
+homepage = "https://github.com/cohaereo/egui-d3d11-renderer"
+repository = "https://github.com/cohaereo/egui-d3d11-renderer"
+license = "MIT/Apache-2.0"
+readme = "README.md"
+categories = ["graphics", "game-development", "hardware-support", "gui"]
+keywords = ["d3d", "directx", "egui", "windows", "winapi"]
+include = ["**/*.rs", "Cargo.toml"]
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+d3d11 = "0.2"
+egui = { version = "0.33.0", features = ["bytemuck"] }
+thiserror = "2"
+
+[dev-dependencies]
+egui_demo_lib = "0.33.0"
+sdl3 = { version = "0.15.1", features = [
+    "raw-window-handle",
+    "build-from-source",
+    "static-link",
+] }
+egui-sdl3-platform = "0.1"
+raw-window-handle = "0.6.2"
