@@ -10,7 +10,7 @@ license = "MIT/Apache-2.0"
 readme = "README.md"
 categories = ["graphics", "game-development", "hardware-support", "gui"]
 keywords = ["d3d", "directx", "egui", "windows", "winapi"]
-include = ["**/*.rs", "Cargo.toml"]
+include = ["**/*.rs", "Cargo.toml", "src/shader/*.bin", "**/*.hlsl"]
 
 [dependencies]
 bytemuck = { version = "1", features = ["derive"] }
